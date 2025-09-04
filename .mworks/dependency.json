@@ -1,1 +1,1 @@
-{"dependencies":[{"libName":"TYPneumatics","projectId":"381","scope":"PUBLIC","version":"v2.0.1-b"},{"libName":"TYPneumaticComponents","projectId":"389","scope":"PUBLIC","version":"v2.1.0-b"}],"modelicaVersion":"4.0.0.TY.1"}
+{"dependencies":[{"libName":"TYPneumatics","projectId":"381","scope":"PUBLIC","version":"v2.0.1-b"},{"libName":"TYPneumaticComponents","projectId":"389","scope":"PUBLIC","version":"v2.1.0-b"},{"libName":"TYGasMedia","projectId":"388","scope":"PUBLIC","version":"V2.0.1"}],"modelicaVersion":"4.0.0.TY.1"}
